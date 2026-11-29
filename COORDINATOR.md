@@ -16,6 +16,7 @@ Things to check for the next streamer before coordinating with the previous stre
 - [ ] Make sure there are no panels or chat commands related to "donate" or "charity" that do not go to the donate page for the event - "tip" is fine
 - [ ] Make sure the streamer has the "Charity" Twitch tag
 - [ ] If the streamer wants to you can quiz them on the [Talking Points](https://www.github.com/Showciety/SGB/blob/main/README.md#talking-points) to make sure they remember them correctly! (OPTIONAL)
+- [ ] Run some ads before the raid!
 
 ## Previous Streamer Checklist
 Mostly just make sure they are going to raid out on time. Unless there is a dire emergency please ensure that things run as per the schedule.
