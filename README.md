@@ -186,19 +186,20 @@ If your mind blanks while you're live and you need some talking points, we got y
 * Trevor provides the world's largest safe-space social networking community.
 * Trevor educates and creates public awareness around issues relevant to LGBTQ youth and allies.
 
-# Pre-Charity-Stream Checklist:
+# Pre-Stream Checklist:
 
-Start your stream at least **15 minutes** before your slot is scheduled to begin so that you're ready to go when it's time. Post when you're live in [#sgb26-general](https://discord.com/channels/475693157720522752/1549284734796963910) so a coordinator can check to make sure everything looks and sounds good before the raid.
-1. Make sure your overlay looks ok. Power up the game and do a *test recording* or a *test stream* to make sure audio is working properly. You already did this in setup finalization, but it's good to do it again before you're live in case something has changed!
-2. Ensure follower/sub only chat is DISABLED so all viewers are allowed to chat.
-3. Make sure to REMOVE all donation links that aren't for the charity from your twitch panels and bots (e.g. commands, timers, panels, donation links, etc...).
-4. Add Twitch's "Charity" tag to your stream.
-5. Keep the [Donations+](https://app.tiltify.com/teams/ffdb1c2d-cc74-4048-95a1-421720155892/campaigns/ed39637d-61c4-40ca-a3e0-00e3644831b4/overview/donations) page open so you can read donations aloud. (**NOTE:** You must have joined the team on Tiltify to see this page!) (**HOT TIP:** This URL can be added as a Custom Browser Dock in OBS Studio, however it doesn't work the best unless you click the "fullscreen" button and is rather large.)
-7. Try to accomodate any unexpected issues the best you can.
+Start your stream at least **15 minutes** before your slot is scheduled. Coordinators have a checklist to complete that takes time and there may be issues flagged that you must resolve. Failure to cooperate or leave enough time may impact your eligibility to stream for the event in the future. Post when you're live in [#sgb26-general](https://discord.com/channels/475693157720522752/1549284734796963910) so a coordinator can check to make sure everything looks and sounds good before the raid.
+- [ ] Listen to your coordinator and be polite. They decide when the transition between streams happens for the event. Clearly communicate when you are ready to receive the raid and timelines to solve any issues you have.
+- [ ] Make sure your overlay looks ok. Power up the game and do a *test recording* or a *test stream* to make sure audio is working properly. You already did this in setup finalization, but it's good to do it again before you're live in case something has changed!
+- [ ] Ensure follower/sub only chat is DISABLED so all viewers are allowed to chat.
+- [ ] Make sure to REMOVE all donation links that aren't for the charity from your twitch panels and bots (e.g. commands, timers, panels, donation links, etc...).
+- [ ] Add Twitch's "Charity" tag to your stream.
+- [ ] Keep the [Donations+](https://app.tiltify.com/teams/ffdb1c2d-cc74-4048-95a1-421720155892/campaigns/ed39637d-61c4-40ca-a3e0-00e3644831b4/overview/donations) page open so you can read donations aloud. (**NOTE:** You must have joined the team on Tiltify to see this page!) (**HOT TIP:** This URL can be added as a Custom Browser Dock in OBS Studio, however it doesn't work the best unless you click the "fullscreen" button and is rather large.)
+- [ ] Try to accomodate any unexpected issues the best you can.
 
 Stream as you usually would, encouraging donations and talking up the cause (See "Talking Points" if you get stuck). Read out the donation messages as much as you can.
 
-When you have confirmation that the next person on the [schedule](https://horaro.net/sgb26/main) is ready for the switchover, tell your audience what they are in for and then raid into their stream when your time slot is over.
+When you have confirmation that the next person on the [schedule](https://horaro.net/sgb26/main) is ready for the switchover and it is close to the next time slot tell your audience what they are in for and then raid into their stream when your time slot is over. Out of respect for everyone's time and effort put into the event please stream for your whole time slot and not more or less barring a dire emergency. Failure to keep to the schedule may impact your eligibility to stream for the event in the future.
 
 ### Please do your absolute best to start and end on time out of respect to the other streamers participating in the event. Nobody wants their time cut short or to have to vamp for extended periods. That being said sometimes there are emergencies outside of your control so try to be accommodating if you can.
 
